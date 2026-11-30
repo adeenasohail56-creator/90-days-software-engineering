@@ -1,0 +1,51 @@
+
+
+// Create an object called developer with these properties:
+// - name
+// - age
+// - skills (an array of at least three skills)
+// - isLearning
+// - goal
+const develop={
+    name:adan,
+    age:25,
+    skills:[jjava,html,css],
+    isLearning:true,
+    goal:"become a software developer"
+}
+console.log(develop.name, develop.skills[0],develop.goal);
+// Create an array containing three employee objects.
+
+// Each employee should have:
+// - name
+// - department
+// - salary
+// - isActive
+const employees=[{
+    name:"adan",
+    department:"IT",
+    salary:56776,
+    isActive:true
+},{
+    name:"arham",
+    department:"IT",
+    salary:56676,
+    isActive:true
+},{
+    name:"ayat",
+    department:"IT",
+    salary:98776,
+    isActive:false
+}]
+// Print all employee names using forEach().
+// Use filter() to find active employees.
+// Use filter() to find employees earning more than 55,000.
+// Use find() to find Sara.
+// Use map() to create an array containing only employee names.
+// Calculate the total salary of all employees.
+console.log(employees.filter(employees=>employees.isActive===true));
+console.log(employees.filter(employees=>employees.salary>55000));
+console.log(employees.find(employees=>employees.name==="ayat"));
+console.log(employees.map(employees=>employees.map.name));
+consoloe.log(employees.reduce((total,employees)=>total+employees.salary,0));
+
