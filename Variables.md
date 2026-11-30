@@ -11,8 +11,7 @@ A variable is like a **bucket with a label**. The label is the **variable name**
 ```js
 let drink = "Tea";
 drink = "Coffee"; // value replaced
-```
-
+``
 ---
 
 ## **🛠 Why do we need variables?**
