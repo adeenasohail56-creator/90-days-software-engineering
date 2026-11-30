@@ -14,7 +14,6 @@ const develop={
 }
 console.log(develop.name, develop.skills[0],develop.goal);
 // Create an array containing three employee objects.
-
 // Each employee should have:
 // - name
 // - department
