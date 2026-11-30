@@ -1,7 +1,6 @@
 ---
 # 🚀 **Variables in JavaScript – Deep Understanding (Teacher-Level Notes)**
 ---
-
 ## **📌 What are Variables?**
 
 A **variable** is a container that holds data in memory so we can access and modify it later.
